@@ -83,3 +83,11 @@ RFC 본문이나 포함 자산 전체에 일괄 적용하지 않습니다. 각 �
 ## RFC 8252
 
 [RFC 8252 — OAuth 2.0 for Native Apps](https://datatracker.ietf.org/doc/rfc8252/), W. Denniss and J. Bradley, October 2017. [발행본의 영문 저작권 및 Simplified BSD License 고지](https://www.rfc-editor.org/rfc/rfc8252.html)도 함께 보존합니다.
+
+## RFC 9728
+
+[RFC 9728 — OAuth 2.0 Protected Resource Metadata](https://datatracker.ietf.org/doc/html/rfc9728), M. B. Jones, P. Hunt, and A. Parecki, April 2025.
+
+> Copyright (c) 2025 IETF Trust and the persons identified as the document authors. All rights reserved.
+>
+> This document is subject to BCP 78 and the IETF Trust's Legal Provisions Relating to IETF Documents (https://trustee.ietf.org/license-info) in effect on the date of publication of this document. Please review these documents carefully, as they describe your rights and restrictions with respect to this document. Code Components extracted from this document must include Revised BSD License text as described in Section 4.e of the Trust Legal Provisions and are provided without warranty as described in the Revised BSD License.
