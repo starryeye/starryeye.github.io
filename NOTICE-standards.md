@@ -134,6 +134,12 @@ RFC 본문이나 포함 자산 전체에 일괄 적용하지 않습니다. 각 �
 
 Code Components: [IETF Trust Legal Provisions §4.c and §6.d](https://trustee.ietf.org/documents/trust-legal-provisions/tlp-5/).
 
+## W3C WebAuthn Level 3 — §7 한국어 읽기판
+
+[Web Authentication: An API for accessing Public Key Credentials — Level 3](https://www.w3.org/TR/2026/REC-webauthn-3-20260825/), W3C Recommendation, 25 August 2026. Copyright © 2026 World Wide Web Consortium. [W3C Software and Document License](https://www.w3.org/copyright/software-license-2023/).
+
+§7을 발췌해 한국어로 번역하고 개발자 안내 및 가독성 편집을 추가한 비공식 파생 문서입니다. W3C의 공식 한국어판이 아니며 영문 원문이 기준입니다. 원문 고지와 라이선스 전문은 [번역 페이지의 출처 및 라이선스](https://starryeye.github.io/w3c/webauthn-3-rp/#rp-edition-notice)에 있습니다.
+
 ## RFC 7516 — 한국어 읽기판 (완역 아님)
 
 [RFC 7516 — JSON Web Encryption (JWE)](https://datatracker.ietf.org/doc/rfc7516/), M. Jones and J. Hildebrand, May 2015.
