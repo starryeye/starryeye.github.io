@@ -134,11 +134,11 @@ RFC 본문이나 포함 자산 전체에 일괄 적용하지 않습니다. 각 �
 
 Code Components: [IETF Trust Legal Provisions §4.c and §6.d](https://trustee.ietf.org/documents/trust-legal-provisions/tlp-5/).
 
-## MCP 2026-07-28 — Architecture 한국어 읽기판
+## MCP 2026-07-28 — Architecture와 Base Protocol Overview
 
-[Model Context Protocol — Architecture](https://modelcontextprotocol.io/specification/2026-07-28/architecture). Copyright © Model Context Protocol a Series of LF Projects, LLC.
+[Model Context Protocol — Architecture](https://modelcontextprotocol.io/specification/2026-07-28/architecture) 및 [Base Protocol Overview](https://modelcontextprotocol.io/specification/2026-07-28/basic). Copyright © Model Context Protocol a Series of LF Projects, LLC.
 
-Architecture 본문과 각주를 한국어로 번역하고 문장과 표시 형식을 편집한 비공식 파생 문서입니다. 해석의 기준은 공식 영문입니다. [정식 버전의 원문 라이선스 사본](https://starryeye.github.io/mcp/2026-07-28/architecture/upstream-license.txt)에서 Apache-2.0으로의 이전 및 기존 MIT 적용 사항을 확인할 수 있습니다.
+두 페이지의 본문과 해당 각주를 한국어로 번역하고 문장과 표시 형식을 편집한 비공식 파생 문서입니다. 해석의 기준은 공식 영문입니다. [정식 버전의 원문 라이선스 사본](https://starryeye.github.io/mcp/2026-07-28/architecture/upstream-license.txt)에서 Apache-2.0으로의 이전 및 기존 MIT 적용 사항을 확인할 수 있습니다.
 
 ## W3C WebAuthn Level 3 — §7 한국어 읽기판
 
