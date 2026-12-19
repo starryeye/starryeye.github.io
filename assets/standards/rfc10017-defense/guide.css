@@ -32,3 +32,9 @@ body.rfc10017-standalone{margin:0;background:#fafbfd}
 .rfc10017-guide-embed .rfc10017-guide h2{border-bottom:0;padding-bottom:0}
 .rfc10017-guide-embed .rfc10017-guide nav li{margin-bottom:0}
 .rfc10017-guide-embed .rfc10017-guide table :is(th,td){font-size:1em}
+
+.rfc10017-guide .rfc10017-figure{margin:1.25rem 0;display:block}
+.rfc10017-guide .rfc10017-figure-image{display:block;width:fit-content;max-width:100%}
+.rfc10017-guide .rfc10017-figure img{display:block;width:auto;max-width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:.4rem;box-sizing:border-box}
+.rfc10017-guide .rfc10017-figure figcaption,.rfc10017-guide .rfc10017-figure-note{margin:.5rem 0 0;font-size:.9em;color:var(--muted)}
+.rfc10017-guide .rfc10017-figure figcaption a{display:inline-block;white-space:nowrap}
